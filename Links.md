@@ -10,3 +10,4 @@
 - https://github.com/supermedium/aframe-super-hot-loader
 - https://github.com/mikewesthad/navmesh
 - https://github.com/networked-aframe/networked-aframe
+- https://github.com/rdub80/aframe-gui
